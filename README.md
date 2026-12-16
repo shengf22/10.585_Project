@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36464795/README.md)
 # Four-notebook analysis
 
 The four original notebooks are preserved byte for byte. The folder contains
