@@ -47,9 +47,10 @@ records the package versions verified during cleanup.
   feature-extraction figures, and t0–t90 interval selections.
 - `outputs/02_kinetic_model_comparison/`: cohort membership and the current
   t0–t90 fits, model comparisons, distributions, and processing/PCE summaries.
+  Available at 
 - `outputs/03_strength_and_color_tests/review_figures/`: evolving-color fits,
   comparisons, distributions, and processing summaries. The historical folder
-  name is kept because Notebook 3 uses it directly.
+  name is kept because Notebook 3 uses it directly. Available at
 - `outputs/04_dl_explainability/`: the four required upstream CSV inputs and
   the current six-descriptor/Avrami alignment tables and figures.
 
